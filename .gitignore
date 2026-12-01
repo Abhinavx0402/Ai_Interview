@@ -36,3 +36,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local
+# Environment variables and secret credentials
+.env
+.env.*
+!.env.example
